@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Malik Haider, AI Engineer">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c1d95"/><stop offset="0.55" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0e7490"/></linearGradient></defs>
+  <path d="M0 0H1200V250Q900 330 600 270T0 270Z" fill="url(#g)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" fill="#ffffff">
+    <text x="600" y="140" font-size="88" font-weight="700">Malik Haider</text>
+    <text x="600" y="204" font-size="40">AI Engineer</text>
+  </g>
+</svg>
