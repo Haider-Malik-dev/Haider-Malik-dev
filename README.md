@@ -1,6 +1,6 @@
 # Malik Haider
 
-AI engineer building LLM features into real products, mostly for insurance. I've spent over four years shipping production platforms on Laravel, React and TypeScript, and most of my work now is on the model side: assistants, AI-driven CRM workflows, and the evaluation and validation that keep them reliable.
+AI engineer building LLM features into real products, mostly for insurance. I've spent over three years shipping production platforms on Laravel, React and TypeScript, and most of my work now is on the model side: assistants, AI-driven CRM workflows, and the evaluation and validation that keep them reliable.
 
 ## Open-source projects
 
