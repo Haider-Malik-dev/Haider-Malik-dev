@@ -17,7 +17,6 @@ AI engineer building LLM features into real products, mostly for insurance. I've
 Private company code, so not on this profile:
 
 - **Insure123 AI CRM**: classifies email, WhatsApp and live-chat messages, drafts replies from each contact's history and suggests next actions on deals, with an approval step for AI actions
-- **Abu.ai**: learns an insurance agency's routing rules from its inbox history and proposes them for approval
 - **Insure123 broker platform**: ten quote journeys, client and affiliate portals and a staff CRM, on Laravel 12 and React with TypeScript
 - **i23.ai partner sites**: event insurance with live quotes and Stripe checkout, and agency sites whose quote journeys feed a staff CRM
 
