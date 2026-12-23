@@ -4,6 +4,7 @@
 
 AI engineer building LLM features into real products, mostly for insurance. I've spent over three years shipping production platforms on Laravel, React and TypeScript, and most of my work now is on the model side: assistants, AI-driven CRM workflows, and the evaluation and validation that keep them reliable.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-17202b?style=for-the-badge)](https://haider-malik-dev.github.io)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/haider-malik-dev)
 
 </div>
@@ -16,9 +17,29 @@ AI engineer building LLM features into real products, mostly for insurance. I've
 
 ### [docqa-rag](https://github.com/Haider-Malik-dev/docqa-rag)
 
-Ask questions about your own documents and get answers that cite the file and page. Hybrid dense + BM25 retrieval.
+Ask questions about your own documents and get answers that cite the file and page. Hybrid retrieval with an optional reranker, and questions the documents don't cover are refused.
 
 `Python` `FastAPI` `Claude` `fastembed`
+
+</td>
+<td width="50%" valign="top">
+
+### [mcp-policy-server](https://github.com/Haider-Malik-dev/mcp-policy-server)
+
+MCP server that gives Claude Desktop or Claude Code read-only access to insurance policies, claims, quotes and policy wording, with PII masking and an audit log.
+
+`Python` `MCP SDK` `SQLite`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [pii-redactor](https://github.com/Haider-Malik-dev/pii-redactor)
+
+Swaps personal data in insurance text for placeholders before an LLM call and restores it in the reply. Checksum-validated regex plus optional spaCy.
+
+`Python` `spaCy` `FastAPI`
 
 </td>
 <td width="50%" valign="top">
@@ -34,9 +55,29 @@ A tool-using agent that answers plain-English questions about a SQLite database 
 <tr>
 <td width="50%" valign="top">
 
+### [llm-gateway](https://github.com/Haider-Malik-dev/llm-gateway)
+
+Proxy for the Anthropic API with response caching, retries, per-key daily token budgets and a cost log.
+
+`Python` `FastAPI` `httpx` `SQLite`
+
+</td>
+<td width="50%" valign="top">
+
+### [intent-classifier](https://github.com/Haider-Malik-dev/intent-classifier)
+
+Banking intent classification on BANKING77: TF-IDF baselines, a BERT-Tiny fine-tune, and a confidence threshold that sends unsure messages to a person.
+
+`Python` `scikit-learn` `Transformers`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [invoice-extractor](https://github.com/Haider-Malik-dev/invoice-extractor)
 
-Structured data from invoice PDFs and images, checked against business rules and flagged for review when they fail.
+Structured data from invoice PDFs and images, checked against accounting rules and flagged for review when they fail.
 
 `Python` `Claude` `Pydantic` `FastAPI`
 
@@ -45,15 +86,13 @@ Structured data from invoice PDFs and images, checked against business rules and
 
 ### [llm-evals](https://github.com/Haider-Malik-dev/llm-evals)
 
-Tests prompts and models from YAML suites, with cost tracking, run comparison and a CI pass-rate gate.
+Tests prompts and models from YAML suites, with cost tracking, run comparison, and pass-rate and per-case baseline gates for CI.
 
 `Python` `asyncio` `Jinja2`
 
 </td>
 </tr>
 </table>
-
-**Also:** [intent-classifier](https://github.com/Haider-Malik-dev/intent-classifier), banking intent classification on BANKING77 with a DistilBERT fine-tuning pipeline and a TF-IDF baseline.
 
 ## At work
 
