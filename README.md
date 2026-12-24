@@ -134,6 +134,66 @@ Four Claude Code skills that check README numbers against result files, score re
 </tr>
 </table>
 
+## Websites
+
+Five concept designs for invented businesses, each built around one movement and drawn entirely in code. [See all five](https://haider-malik-dev.github.io/react-motion-sites/) or [read the code](https://github.com/Haider-Malik-dev/react-motion-sites).
+
+<table>
+<tr>
+<td colspan="2" valign="top">
+
+<a href="https://haider-malik-dev.github.io/react-motion-sites/norrvik/"><img src="https://haider-malik-dev.github.io/react-motion-sites/previews/norrvik.jpg" alt="A steel gear in 3D beside the words The gear that works by bending" width="100%"></a>
+
+### [Norrvik](https://haider-malik-dev.github.io/react-motion-sites/norrvik/)
+
+Gears for robot joints. Scrolling takes a strain wave gear apart in real-time 3D, goes in close on its teeth and ends inside a robot arm. Then you size a joint, and the arm changes to match.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://haider-malik-dev.github.io/react-motion-sites/skerry-line/"><img src="https://haider-malik-dev.github.io/react-motion-sites/previews/skerry-line.jpg" alt="A nautical chart with a ferry at the island of Ansey" width="100%"></a>
+
+### [Skerry Line](https://haider-malik-dev.github.io/react-motion-sites/skerry-line/)
+
+An island ferry. Scrolling sails the boat along a nautical chart and stops at each port. The timetable finds your next boat.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://haider-malik-dev.github.io/react-motion-sites/cone-nine/"><img src="https://haider-malik-dev.github.io/react-motion-sites/previews/cone-nine.jpg" alt="A glowing pot in a kiln at 1,000 degrees" width="100%"></a>
+
+### [Cone Nine](https://haider-malik-dev.github.io/react-motion-sites/cone-nine/)
+
+A pottery studio. Scrolling fires a pot from 20 to 1,280&nbsp;°C, and the page takes its colours from the kiln. Then you pick a glaze.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://haider-malik-dev.github.io/react-motion-sites/loose-strings/"><img src="https://haider-malik-dev.github.io/react-motion-sites/previews/loose-strings.jpg" alt="The words Loose Strings hanging on strings" width="100%"></a>
+
+### [Loose Strings](https://haider-malik-dev.github.io/react-motion-sites/loose-strings/)
+
+A puppet festival. The title hangs on twelve strings you can pull. Choose a show and a marionette acts it out.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://haider-malik-dev.github.io/react-motion-sites/dry-bunting/"><img src="https://haider-malik-dev.github.io/react-motion-sites/previews/dry-bunting.jpg" alt="A crowd in the rain under a yellow and white umbrella" width="100%"></a>
+
+### [Dry Bunting](https://haider-malik-dev.github.io/react-motion-sites/dry-bunting/)
+
+Weather cover for events. The umbrella is as wide as the cover you choose, and the rain lands on whoever is left outside it.
+
+</td>
+</tr>
+</table>
+
+`React` `TypeScript` `GSAP` `Three.js` `Vite`
+
 ## At work
 
 Private company code, so not on this profile:
