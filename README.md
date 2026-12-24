@@ -136,7 +136,7 @@ Four Claude Code skills that check README numbers against result files, score re
 
 ## Websites
 
-Five concept designs for invented businesses, each built around one movement and drawn entirely in code. [See all five](https://haider-malik-dev.github.io/react-motion-sites/) or [read the code](https://github.com/Haider-Malik-dev/react-motion-sites).
+Eight concept designs for invented businesses, each built around one movement and drawn entirely in code. [See all eight](https://haider-malik-dev.github.io/react-motion-sites/) or [read the code](https://github.com/Haider-Malik-dev/react-motion-sites).
 
 <table>
 <tr>
@@ -147,6 +147,37 @@ Five concept designs for invented businesses, each built around one movement and
 ### [Norrvik](https://haider-malik-dev.github.io/react-motion-sites/norrvik/)
 
 Gears for robot joints. Scrolling takes a strain wave gear apart in real-time 3D, goes in close on its teeth and ends inside a robot arm. Then you size a joint, and the arm changes to match.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://haider-malik-dev.github.io/react-motion-sites/pinfold/"><img src="https://haider-malik-dev.github.io/react-motion-sites/previews/pinfold.jpg" alt="A padlock cut open, with a key lifting six coloured pins" width="100%"></a>
+
+### [Pinfold](https://haider-malik-dev.github.io/react-motion-sites/pinfold/)
+
+Brass padlocks. Scrolling takes the front off a padlock, slides the key in and turns it. Then you cut a key for a new lock.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://haider-malik-dev.github.io/react-motion-sites/swayne/"><img src="https://haider-malik-dev.github.io/react-motion-sites/previews/swayne.jpg" alt="A golden ball on cables with pistons round it, inside the top of a tower" width="100%"></a>
+
+### [Swayne](https://haider-malik-dev.github.io/react-motion-sites/swayne/)
+
+Dampers for tall buildings. Scrolling climbs a swaying tower in a storm to the 400&nbsp;tonne ball that steadies it. Then you tune the ball, and the same tower without one sways beside it.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<a href="https://haider-malik-dev.github.io/react-motion-sites/pellam/"><img src="https://haider-malik-dev.github.io/react-motion-sites/previews/pellam.jpg" alt="A camera lens in 3D beside the words Six pieces of glass, one sharp point" width="100%"></a>
+
+### [Pellam](https://haider-malik-dev.github.io/react-motion-sites/pellam/)
+
+A camera lens. Scrolling opens the lens, sends light through its six pieces of glass and closes the iris. Then you focus on a harbour at night, choose an aperture and keep the picture.
 
 </td>
 </tr>
