@@ -136,9 +136,40 @@ Four Claude Code skills that check README numbers against result files, score re
 
 ## Websites
 
-Eight concept designs for invented businesses, each built around one movement and drawn entirely in code. [See all eight](https://haider-malik-dev.github.io/react-motion-sites/) or [read the code](https://github.com/Haider-Malik-dev/react-motion-sites).
+Eleven concept designs, each built around one movement and drawn entirely in code. The first three are there to be played with, and the other eight are for invented businesses. [See all eleven](https://haider-malik-dev.github.io/react-motion-sites/) or [read the code](https://github.com/Haider-Malik-dev/react-motion-sites).
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+<a href="https://haider-malik-dev.github.io/react-motion-sites/namesake/"><img src="https://haider-malik-dev.github.io/react-motion-sites/previews/namesake.jpg" alt="An orange flower growing through the name Oscar" width="100%"></a>
+
+### [Namesake](https://haider-malik-dev.github.io/react-motion-sites/namesake/)
+
+A flower for every name. Type a name and its flower opens in real-time 3D. The letters decide the petals and the colours, so the same name always grows the same flower. Up to twelve names make a bunch you can save as a picture or send as a link.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://haider-malik-dev.github.io/react-motion-sites/roost/"><img src="https://haider-malik-dev.github.io/react-motion-sites/previews/roost.jpg" alt="Thousands of birds spelling hello over a lake at sunset" width="100%"></a>
+
+### [Roost](https://haider-malik-dev.github.io/react-motion-sites/roost/)
+
+Ten thousand starlings. They scatter from your pointer and fly into the letters of any word you type. Each bird steers by the seven nearest to it.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://haider-malik-dev.github.io/react-motion-sites/nonpareil/"><img src="https://haider-malik-dev.github.io/react-motion-sites/previews/nonpareil.jpg" alt="The word Nonpareil in marbled ink, with a line dragged through it" width="100%"></a>
+
+### [Nonpareil](https://haider-malik-dev.github.io/react-motion-sites/nonpareil/)
+
+A tray of marbling ink. Drop ink, comb it into patterns, then lay the paper on it and keep the print.
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
