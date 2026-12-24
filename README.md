@@ -35,11 +35,31 @@ MCP server that gives Claude Desktop or Claude Code read-only access to insuranc
 <tr>
 <td width="50%" valign="top">
 
+### [claim-frequency](https://github.com/Haider-Malik-dev/claim-frequency)
+
+Predicts motor insurance claims on 678,013 French policies. Compares a Poisson GLM with gradient boosting, including a version that never predicts fewer claims for a worse driving record.
+
+`Python` `scikit-learn` `pandas`
+
+</td>
+<td width="50%" valign="top">
+
 ### [pii-redactor](https://github.com/Haider-Malik-dev/pii-redactor)
 
 Swaps personal data in insurance text for placeholders before an LLM call and restores it in the reply. Checksum-validated regex plus optional spaCy.
 
 `Python` `spaCy` `FastAPI`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [injection-guard](https://github.com/Haider-Malik-dev/injection-guard)
+
+Checks emails, documents and tool results for hidden instructions before an LLM reads them. Named rules, decoding of disguised text and an optional classifier.
+
+`Python` `scikit-learn`
 
 </td>
 <td width="50%" valign="top">
@@ -64,6 +84,17 @@ Proxy for the Anthropic API with response caching, retries, per-key daily token 
 </td>
 <td width="50%" valign="top">
 
+### [llm-trace](https://github.com/Haider-Malik-dev/llm-trace)
+
+Records an LLM app's model and tool calls in a local SQLite file and shows each run as a tree or an HTML timeline. Prompts are not stored by default.
+
+`Python` `SQLite` `Anthropic SDK`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [intent-classifier](https://github.com/Haider-Malik-dev/intent-classifier)
 
 Banking intent classification on BANKING77: TF-IDF baselines, a BERT-Tiny fine-tune, and a confidence threshold that sends unsure messages to a person.
@@ -71,8 +102,6 @@ Banking intent classification on BANKING77: TF-IDF baselines, a BERT-Tiny fine-t
 `Python` `scikit-learn` `Transformers`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [invoice-extractor](https://github.com/Haider-Malik-dev/invoice-extractor)
@@ -82,6 +111,8 @@ Structured data from invoice PDFs and images, checked against accounting rules a
 `Python` `Claude` `Pydantic` `FastAPI`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [llm-evals](https://github.com/Haider-Malik-dev/llm-evals)
@@ -89,6 +120,15 @@ Structured data from invoice PDFs and images, checked against accounting rules a
 Tests prompts and models from YAML suites, with cost tracking, run comparison, and pass-rate and per-case baseline gates for CI.
 
 `Python` `asyncio` `Jinja2`
+
+</td>
+<td width="50%" valign="top">
+
+### [agent-skills](https://github.com/Haider-Malik-dev/agent-skills)
+
+Four Claude Code skills that check README numbers against result files, score retrieval, review agent inputs and look for real personal data in test files.
+
+`Python` `Agent Skills`
 
 </td>
 </tr>
