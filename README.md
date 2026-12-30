@@ -35,6 +35,26 @@ MCP server that gives Claude Desktop or Claude Code read-only access to insuranc
 <tr>
 <td width="50%" valign="top">
 
+### [smog-forecast](https://github.com/Haider-Malik-dev/smog-forecast)
+
+Forecasts tomorrow's PM2.5 for Lahore, Karachi, Islamabad and Peshawar at 6 pm the evening before, with a range and the chance of a very unhealthy day. Average error is 12% lower than assuming the last 24 hours repeat.
+
+`Python` `scikit-learn` `pandas`
+
+</td>
+<td width="50%" valign="top">
+
+### [scam-triage](https://github.com/Haider-Malik-dev/scam-triage)
+
+Sorts reported scam texts by type, names the pressure tactics and says what to do next. Gets the type right for 80.7% of texts from campaigns it has never seen, against 60.0% for keyword rules.
+
+`Python` `scikit-learn` `SciPy`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [claim-frequency](https://github.com/Haider-Malik-dev/claim-frequency)
 
 Predicts motor insurance claims on 678,013 French policies. Compares a Poisson GLM with gradient boosting, including a version that never predicts fewer claims for a worse driving record.
@@ -44,6 +64,17 @@ Predicts motor insurance claims on 678,013 French policies. Compares a Poisson G
 </td>
 <td width="50%" valign="top">
 
+### [leaf-check](https://github.com/Haider-Malik-dev/leaf-check)
+
+Tells bean rust, angular leaf spot and healthy leaves apart from one phone photo, offline. Says "cannot tell" when the photo is bad or shows another plant.
+
+`Python` `DINOv2` `ONNX Runtime`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [pii-redactor](https://github.com/Haider-Malik-dev/pii-redactor)
 
 Swaps personal data in insurance text for placeholders before an LLM call and restores it in the reply. Checksum-validated regex plus optional spaCy.
@@ -51,8 +82,6 @@ Swaps personal data in insurance text for placeholders before an LLM call and re
 `Python` `spaCy` `FastAPI`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [injection-guard](https://github.com/Haider-Malik-dev/injection-guard)
@@ -62,6 +91,8 @@ Checks emails, documents and tool results for hidden instructions before an LLM 
 `Python` `scikit-learn`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [sql-agent](https://github.com/Haider-Malik-dev/sql-agent)
@@ -71,8 +102,6 @@ A tool-using agent that answers plain-English questions about a SQLite database 
 `Python` `Claude tool use` `sqlglot`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [llm-gateway](https://github.com/Haider-Malik-dev/llm-gateway)
@@ -82,6 +111,8 @@ Proxy for the Anthropic API with response caching, retries, per-key daily token 
 `Python` `FastAPI` `httpx` `SQLite`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [llm-trace](https://github.com/Haider-Malik-dev/llm-trace)
@@ -91,8 +122,6 @@ Records an LLM app's model and tool calls in a local SQLite file and shows each 
 `Python` `SQLite` `Anthropic SDK`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [intent-classifier](https://github.com/Haider-Malik-dev/intent-classifier)
@@ -102,6 +131,8 @@ Banking intent classification on BANKING77: TF-IDF baselines, a BERT-Tiny fine-t
 `Python` `scikit-learn` `Transformers`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [invoice-extractor](https://github.com/Haider-Malik-dev/invoice-extractor)
@@ -111,8 +142,6 @@ Structured data from invoice PDFs and images, checked against accounting rules a
 `Python` `Claude` `Pydantic` `FastAPI`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [llm-evals](https://github.com/Haider-Malik-dev/llm-evals)
@@ -122,7 +151,9 @@ Tests prompts and models from YAML suites, with cost tracking, run comparison, a
 `Python` `asyncio` `Jinja2`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### [agent-skills](https://github.com/Haider-Malik-dev/agent-skills)
 
