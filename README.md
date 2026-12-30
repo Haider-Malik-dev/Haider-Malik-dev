@@ -55,6 +55,35 @@ Sorts reported scam texts by type, names the pressure tactics and says what to d
 <tr>
 <td width="50%" valign="top">
 
+### [complaint-wait](https://github.com/Haider-Malik-dev/complaint-wait)
+
+Tells you whether a complaint to New York's 311 line is taking unusually long, and what to expect from here. Its "nine in ten are closed by then" figure held for 86.0% of 52,089 later complaints.
+
+`Python` `scikit-learn` `pandas`
+
+</td>
+<td width="50%" valign="top">
+
+### [voice-notes](https://github.com/Haider-Malik-dev/voice-notes)
+
+Searches a folder of voice messages by the words said in them, offline, and gives the file, the minute and the sentence. The right recording out of 100 came first for 92% of 257 searches.
+
+`Python` `Whisper` `SQLite`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [roman-urdu](https://github.com/Haider-Malik-dev/roman-urdu)
+
+Writes Urdu typed in English letters in Urdu script, and finds a word however it was spelled. Word error rate is 15.9% on 4,880 sentences, against 49.8% for the best simple method.
+
+`Python` `NumPy` `NLP`
+
+</td>
+<td width="50%" valign="top">
+
 ### [claim-frequency](https://github.com/Haider-Malik-dev/claim-frequency)
 
 Predicts motor insurance claims on 678,013 French policies. Compares a Poisson GLM with gradient boosting, including a version that never predicts fewer claims for a worse driving record.
@@ -62,6 +91,8 @@ Predicts motor insurance claims on 678,013 French policies. Compares a Poisson G
 `Python` `scikit-learn` `pandas`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [leaf-check](https://github.com/Haider-Malik-dev/leaf-check)
@@ -71,8 +102,6 @@ Tells bean rust, angular leaf spot and healthy leaves apart from one phone photo
 `Python` `DINOv2` `ONNX Runtime`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [pii-redactor](https://github.com/Haider-Malik-dev/pii-redactor)
@@ -82,6 +111,8 @@ Swaps personal data in insurance text for placeholders before an LLM call and re
 `Python` `spaCy` `FastAPI`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [injection-guard](https://github.com/Haider-Malik-dev/injection-guard)
@@ -91,8 +122,6 @@ Checks emails, documents and tool results for hidden instructions before an LLM 
 `Python` `scikit-learn`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [sql-agent](https://github.com/Haider-Malik-dev/sql-agent)
@@ -102,6 +131,8 @@ A tool-using agent that answers plain-English questions about a SQLite database 
 `Python` `Claude tool use` `sqlglot`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [llm-gateway](https://github.com/Haider-Malik-dev/llm-gateway)
@@ -111,8 +142,6 @@ Proxy for the Anthropic API with response caching, retries, per-key daily token 
 `Python` `FastAPI` `httpx` `SQLite`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [llm-trace](https://github.com/Haider-Malik-dev/llm-trace)
@@ -122,6 +151,8 @@ Records an LLM app's model and tool calls in a local SQLite file and shows each 
 `Python` `SQLite` `Anthropic SDK`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [intent-classifier](https://github.com/Haider-Malik-dev/intent-classifier)
@@ -131,8 +162,6 @@ Banking intent classification on BANKING77: TF-IDF baselines, a BERT-Tiny fine-t
 `Python` `scikit-learn` `Transformers`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [invoice-extractor](https://github.com/Haider-Malik-dev/invoice-extractor)
@@ -142,6 +171,8 @@ Structured data from invoice PDFs and images, checked against accounting rules a
 `Python` `Claude` `Pydantic` `FastAPI`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [llm-evals](https://github.com/Haider-Malik-dev/llm-evals)
@@ -151,9 +182,7 @@ Tests prompts and models from YAML suites, with cost tracking, run comparison, a
 `Python` `asyncio` `Jinja2`
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### [agent-skills](https://github.com/Haider-Malik-dev/agent-skills)
 
