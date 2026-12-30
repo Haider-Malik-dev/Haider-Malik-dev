@@ -196,9 +196,20 @@ Four Claude Code skills that check README numbers against result files, score re
 
 ## Websites
 
-Eleven concept designs, each built around one movement and drawn entirely in code. The first three are there to be played with, and the other eight are for invented businesses. [See all eleven](https://haider-malik-dev.github.io/react-motion-sites/) or [read the code](https://github.com/Haider-Malik-dev/react-motion-sites).
+Twelve concept designs, drawn entirely in code. Noonmark is an invented apartment tower ([code](https://github.com/Haider-Malik-dev/apartment-tour-3d)). The other eleven are each built around one movement: three are there to be played with, and eight are for invented businesses. [See those eleven](https://haider-malik-dev.github.io/react-motion-sites/) or [read their code](https://github.com/Haider-Malik-dev/react-motion-sites).
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+<a href="https://haider-malik-dev.github.io/apartment-tour-3d/"><img src="https://haider-malik-dev.github.io/apartment-tour-3d/share.jpg" alt="A slim apartment tower on a headland by the sea, in late afternoon light" width="100%"></a>
+
+### [Noonmark](https://haider-malik-dev.github.io/apartment-tour-3d/)
+
+A 3D apartment tower you can walk through. Turn the tower, open a floor to see the home from above, then walk through its rooms. Set the hour and the month, and the sun moves to where it would really be near Karachi. Each room says when direct sun reaches its floor.
+
+</td>
+</tr>
 <tr>
 <td colspan="2" valign="top">
 
