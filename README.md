@@ -58,6 +58,10 @@ Concept designs in React, TypeScript and three.js. No photos or stock models; ev
 <tr><td width="50%" valign="top"><a href="https://haider-malik-dev.github.io/stadium-seats-3d/"><img src="https://haider-malik-dev.github.io/previews/amaltas-ground.jpg" alt="A full cricket ground under floodlights, with a clock tower on the pavilion" width="100%"></a><br><a href="https://haider-malik-dev.github.io/stadium-seats-3d/"><b>Amaltas Ground</b></a><br>Try any of 12,288 seats in an invented Lahore cricket ground: the view, the shade by the hour and a six. (<a href="https://github.com/Haider-Malik-dev/stadium-seats-3d">code</a>)</td><td width="50%" valign="top"><a href="https://haider-malik-dev.github.io/plot-to-house-3d/"><img src="https://haider-malik-dev.github.io/previews/plot-to-house.jpg" alt="A scale model of a courtyard house with an arched balcony" width="100%"></a><br><a href="https://haider-malik-dev.github.io/plot-to-house-3d/"><b>Plot to house</b></a><br>Choose a plot in marlas and a model of a house that fits it builds itself, with a plan you can print. (<a href="https://github.com/Haider-Malik-dev/plot-to-house-3d">code</a>)</td></tr>
 </table>
 
+<a href="https://haider-malik-dev.github.io/night-train-3d/"><img src="https://haider-malik-dev.github.io/previews/night-train-large.jpg" alt="A dark red sleeper train on a hill above the sea just after sunset" width="100%"></a>
+
+**[The Saltarel](https://haider-malik-dev.github.io/night-train-3d/)** is an invented night train from the sea to the snow. Lift the roof off any of six carriages, stand on any of eight platforms, or lie in a berth and see what its window gets under that night's real sun and moon. ([code](https://github.com/Haider-Malik-dev/night-train-3d))
+
 Eleven more, each built around one movement:
 
 <table>
