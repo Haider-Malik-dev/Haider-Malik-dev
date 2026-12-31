@@ -52,7 +52,11 @@ Concept designs in React, TypeScript and three.js. No photos or stock models; ev
 
 <a href="https://haider-malik-dev.github.io/apartment-tour-3d/"><img src="https://haider-malik-dev.github.io/apartment-tour-3d/share.jpg" alt="A slim apartment tower on a headland by the sea, in late afternoon light" width="100%"></a>
 
-**[Noonmark](https://haider-malik-dev.github.io/apartment-tour-3d/)** is an invented apartment tower you can walk through. Set the hour and the month, and each room shows when the sun reaches its floor. ([code](https://github.com/Haider-Malik-dev/apartment-tour-3d))
+**[Noonmark](https://haider-malik-dev.github.io/apartment-tour-3d/)** is an invented apartment tower with sixteen levels, and no two share a plan. Slide the floors apart, ride the glass lift from the parking to the roof garden, and see when the sun reaches each room. ([code](https://github.com/Haider-Malik-dev/apartment-tour-3d))
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://haider-malik-dev.github.io/stadium-seats-3d/"><img src="https://haider-malik-dev.github.io/previews/amaltas-ground.jpg" alt="A full cricket ground under floodlights, with a clock tower on the pavilion" width="100%"></a><br><a href="https://haider-malik-dev.github.io/stadium-seats-3d/"><b>Amaltas Ground</b></a><br>Try any of 12,288 seats in an invented Lahore cricket ground: the view, the shade by the hour and a six. (<a href="https://github.com/Haider-Malik-dev/stadium-seats-3d">code</a>)</td><td width="50%" valign="top"><a href="https://haider-malik-dev.github.io/plot-to-house-3d/"><img src="https://haider-malik-dev.github.io/previews/plot-to-house.jpg" alt="A scale model of a courtyard house with an arched balcony" width="100%"></a><br><a href="https://haider-malik-dev.github.io/plot-to-house-3d/"><b>Plot to house</b></a><br>Choose a plot in marlas and a model of a house that fits it builds itself, with a plan you can print. (<a href="https://github.com/Haider-Malik-dev/plot-to-house-3d">code</a>)</td></tr>
+</table>
 
 Eleven more, each built around one movement:
 
